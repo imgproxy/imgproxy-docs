@@ -22,7 +22,7 @@ Working with a large amount of data can result in allocating some memory that is
 MALLOC_ARENA_MAX=2 imgproxy
 ```
 
-This will reduce GLib memory appetites by reducing the number of malloc arenas that it can create. By default GLib creates one are per thread, and this would follow to a memory fragmentation.
+This will reduce GLib memory appetites by reducing the number of malloc arenas that it can create. By default GLib creates one arena per thread, and this would follow to a memory fragmentation.
 
 
 ## Using alternative malloc implementations
